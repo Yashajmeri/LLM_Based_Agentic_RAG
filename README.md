@@ -96,6 +96,10 @@ pip install -r requirements.txt
 Get a free key at **console.groq.com → API Keys**, then:
 
 ```bash
+# Windows
+copy .env.example .env
+
+# macOS / Linux
 cp .env.example .env
 ```
 
