@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.pyc
+*.pyo
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment / secrets
+.env
+
+# Project outputs
+eval_results.json
+*.log
